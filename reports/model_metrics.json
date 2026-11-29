@@ -1,0 +1,13 @@
+{
+  "model_version": "LR1-7bbad66e-rs42",
+  "evaluated_on": "held-out test set",
+  "r2": 0.09834310218261821,
+  "mae_min": 7.168325519015073,
+  "mse_min2": 77.68324097908496,
+  "rmse_min": 8.813809674543974,
+  "train_rows": 33562,
+  "test_rows": 8391,
+  "test_size": 0.2,
+  "random_state": 42,
+  "generated_at_utc": "2026-08-23T21:12:20+00:00"
+}

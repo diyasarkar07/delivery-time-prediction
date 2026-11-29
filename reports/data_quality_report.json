@@ -1,0 +1,19 @@
+{
+  "source_url": "https://www.kaggle.com/datasets/changlechangsu/india-food-delivery-time-prediction",
+  "source_filename": "archive.zip",
+  "source_sha256": "4887f65e0c8bd623a151202e96624095cc20579e8d889dd5ca5aa3bccd0e815e",
+  "processed_sha256": "7bbad66ea277056c669299dea3e1cab8f3cecad034f5ffe7b53abcc89d0dde23",
+  "source_rows": 41953,
+  "processed_rows": 41953,
+  "rejected_rows": 0,
+  "rejection_counts": {
+    "missing_critical_value": 0,
+    "invalid_gps": 0,
+    "invalid_target": 0,
+    "invalid_distance": 0,
+    "exact_duplicate_rows": 0,
+    "duplicate_id_conflict": 0
+  },
+  "created_at_utc": "2026-08-23T21:12:19+00:00",
+  "pipeline_version": "prep-v1"
+}
